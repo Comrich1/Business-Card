@@ -1,0 +1,29 @@
+Body{
+    margin: 20px;
+   font-family: serif;
+}
+ 
+img{
+   width: 150px;
+}
+
+.main{
+    
+    display: flex;
+    justify-content: space-around;
+    width: 400px;
+    margin: 20px auto;
+    padding: 15px;
+    background: brown;
+    border-bottom: 5px solid maroon;
+    border-radius: 6px;
+    
+}
+
+.avatar{
+ 
+    padding-top: 10px;
+    text-align: center;
+   
+    
+}
